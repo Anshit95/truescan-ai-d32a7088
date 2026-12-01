@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Anyone can check lockout status" ON public.failed_login_attempts;
